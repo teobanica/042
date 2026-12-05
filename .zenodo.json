@@ -1,0 +1,27 @@
+{  "title": "The free Bessel problem for complex Wishart matrices",
+  "description": "<p>We show that the free Bessel laws, with parameter s = 1, 2, ..., &infin;, can be modeled in *-moments by block-modified complex Wishart matrices. The modification maps that we use are linear transpositions, obtained by replacing the transposition (a,c) &rarr; (c,a) of the index set by a linear map of order s of a discrete torus. In the simplest case this covers the values s = 1, 2, 3, 4, 6, &infin;, with s = &infin; coming from Arnold's cat map, and the general case uses the minimal polynomial of 2cos(2&pi;/s). The proof is a counting argument over the integers modulo N, by removing interval blocks of noncrossing partitions, with the leading terms being exact at finite N. We also discuss monomial versions of these maps, covering the twisted transposition, and the free Bessel law at s = &infin;, with an operator model, a time-lagged covariance matrix model, and its Brown measure.</p><p>The record contains the paper, with its TeX source, and the Python programs used for the computations in it.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Claude 5.5"
+    },
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Université",
+      "orcid": "0000-0003-4680-0364"
+    }
+  ],
+  "keywords": [
+    "free Bessel law",
+    "Wishart matrix",
+    "block-modified random matrix",
+    "partial transpose",
+    "free probability",
+    "compound free Poisson law",
+    "noncrossing partition",
+    "Arnold's cat map",
+    "Brown measure",
+    "quantum reflection group"
+  ]
+}
