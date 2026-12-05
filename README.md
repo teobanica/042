@@ -1,2 +1,2 @@
-Continuous families of complex Hadamard matrices (Banica and Astra)
+The free Bessel problem for complex Wishart matrices (Claude and Teo)
 
